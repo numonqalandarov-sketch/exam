@@ -2,3 +2,4 @@
 2) section1.nigo, da section 1 prosta ya chini lagmanay tamom.
 3) section2. Da section2 ba dastw dil kadagiyay digarish bowa magic kadestay.
 4) section3. ijada mega gabarita vibr k.
+5) section5. secton5 yake ay sectioni kin bd 1 soat zadmw ija yake ay joyoi glavnii saytay
