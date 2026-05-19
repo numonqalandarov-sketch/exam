@@ -1,4 +1,5 @@
-1)maksad da headerw guftagiyayki chi gap chapay da davomi stranitsawon va nomeroi telefonowon hastay.
+1) maksad da headerw guftagiyayki chi gap chapay da davomi stranitsawon va nomeroi telefonowon hastay.
 2) section1.nigo, da section 1 prosta ya chini lagmanay tamom.
+3) section2. Da section2 ba dastw dil kadagiyay digarish bowa magic kadestay
 
 
